@@ -13,8 +13,6 @@
 #jumpserver/jms_core:v4.7.0
 #teleport/teleport:latest
 
-#skywalking-oap-server:latest
-#skywalking-ui:latest
 #canal/canal-admin:v1.1.5
 openjdk:17
 python:3.11-slim
