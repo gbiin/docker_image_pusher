@@ -17,3 +17,4 @@
 #skywalking-ui:latest
 #canal/canal-admin:v1.1.5
 openjdk:17
+python:3.11-slim
