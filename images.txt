@@ -13,6 +13,6 @@
 #jumpserver/jms_core:v4.7.0
 #teleport/teleport:latest
 
-openjdk:17
+eclipse-temurin:17-jdk
 python:3.11-slim
-
+jumpserver/core:v4.10.22-ce
